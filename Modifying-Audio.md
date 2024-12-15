@@ -46,7 +46,7 @@ You can also modify the subtitles SoundObjects use, and the length of the subtit
 You can not include DurationOverride, KeyOverride, or TimedKeys and they will be set to the vanilla values for that SoundObject.
 Or, you can use -1 for DurationOverride and "" for KeyOverride to indicate that the default values should be used for those properties, while still including them in the json.
 
-Another feature exclusive to SoundObjects is sound variation. If you wanted to have multiple slap sounds that get chosen at random, you can name them like so:
+Another feature exclusive to SoundObjects is sound variation. If you wanted to have 3 slap sounds that get chosen at random, you can put 3 wav files in the SoundObjects folder and name them like so:
 * BAL_Slap.wav
 * BAL_Slap.1.wav
 * BAL_Slap.2.wav
