@@ -9,7 +9,7 @@ The SoundObjects folder in your Texture Pack is where most sound modifications w
 
 You can also modify the subtitles SoundObjects use, and the length of the subtitle. You do this via putting a json file as the same name as the SoundObject. Below is a recreation of the default 4 notebooks line as an override.
 
-```
+```json
 {
 	"DurationOverride":17.3911,
 	"KeyOverride":"Vfx_BAL_AllNotebooks_1",
