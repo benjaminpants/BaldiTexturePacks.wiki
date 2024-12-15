@@ -52,6 +52,7 @@ Another feature exclusive to SoundObjects is sound variation. If you wanted to h
 * BAL_Slap.2.wav
 
 Note that you must have one with the original name, otherwise the others will get ignored.
+_It is advised to not use this for extra voice lines, as all sound variations have to share the same subtitle._
 
 # AudioClips
 AudioClips, with certain exceptions, are ambient sounds or sounds not vital enough to gameplay to get a sound. Just look at the README.txt in the core AudioClips folder for a list of which sounds those are. Just put a WAV of the same name to replace it, nothing special here.
