@@ -7,7 +7,7 @@ SoundObjects are a type of object used by Plus to manage most audio played by th
 
 The SoundObjects folder in your Texture Pack is where most sound modifications will go. Instead of being based off of the name of the underlying audio file, it is now based off of the name of the SoundObject. This allows for things previously not possible, such as giving different sounds to things that share the same sound clip. (For example, the auto door and the elevator both use the same sound clips, but since they are separate SoundObjects, you can target them separately.
 
-You can also modify the subtitles SoundObjects use, and the length of the subtitle. You do this via putting a json file as the same name as the SoundObject. Below is a recreation of the default 4 notebooks line as an override.
+You can also modify the subtitles SoundObjects use, and the length of the subtitle. You do this via putting a json file as the same name as the SoundObject. Below is a recreation of the default 4 notebooks line as an override, to serve as an example.
 
 ```json
 {
