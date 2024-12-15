@@ -48,3 +48,6 @@ Or, you can use -1 for DurationOverride and "" for KeyOverride to indicate that 
 
 # AudioClips
 AudioClips, with certain exceptions, are ambient sounds or sounds not vital enough to gameplay to get a sound. Just look at the README.txt in the core AudioClips folder for a list of which sounds those are. Just put a WAV of the same name to replace it, nothing special here.
+
+# Midis
+For midis, core has a list of valid midi names used by the game. Put a .mid file in the midi folder to replace it.
