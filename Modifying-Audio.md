@@ -45,3 +45,6 @@ You can also modify the subtitles SoundObjects use, and the length of the subtit
 
 You can not include DurationOverride, KeyOverride, or TimedKeys and they will be set to the vanilla values for that SoundObject.
 Or, you can use -1 for DurationOverride and "" for KeyOverride to indicate that the default values should be used for those properties, while still including them in the json.
+
+# AudioClips
+AudioClips, with certain exceptions, are ambient sounds or sounds not vital enough to gameplay to get a sound. Just look at the README.txt in the core AudioClips folder for a list of which sounds those are. Just put a WAV of the same name to replace it, nothing special here.
