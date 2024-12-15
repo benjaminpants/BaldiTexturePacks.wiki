@@ -1,0 +1,45 @@
+Modifying audio is a bit more complicated than it once was.
+And WAV files must be used, no other format will be acknowledged by the mod.
+There are two folders dedicated to modifying sound.
+
+# SoundObjects
+SoundObjects are a type of object used by Plus to manage most audio played by the game, and any sound that has a subtitle is required to be a SoundObject.
+
+The SoundObjects folder in your Texture Pack is where most sound modifications will go. Instead of being based off of the name of the underlying audio file, it is now based off of the name of the SoundObject. This allows for things previously not possible, such as giving different sounds to things that share the same sound clip. (For example, the auto door and the elevator both use the same sound clips, but since they are separate SoundObjects, you can target them separately.
+
+You can also modify the subtitles SoundObjects use, and the length of the subtitle. You do this via putting a json file as the same name as the SoundObject. Below is a recreation of the default 4 notebooks line as an override.
+
+`{
+	"DurationOverride":17.3911,
+	"KeyOverride":"Vfx_BAL_AllNotebooks_1",
+	"TimedKeys":[
+		{
+			"key":"Vfx_4",
+			"time":3.35,
+			"encrypted":false
+		},
+		{
+			"key":"Vfx_BAL_AllNotebooks_2",
+			"time":4.25,
+			"encrypted":false
+		},
+		{
+			"key":"Vfx_BAL_AllNotebooks_3",
+			"time":5.5,
+			"encrypted":false
+		},
+		{
+			"key":"Vfx_BAL_AllNotebooks_4",
+			"time":8.8,
+			"encrypted":false
+		},
+		{
+			"key":"Vfx_BAL_AllNotebooks_5",
+			"time":15.5,
+			"encrypted":false
+		},
+	]
+}`
+
+You can not include DurationOverride, KeyOverride, or TimedKeys and they will be set to the vanilla values for that SoundObject.
+Or, you can use -1 for DurationOverride and "" for KeyOverride to indicate that the default values should be used for those properties, while still including them in the json.
